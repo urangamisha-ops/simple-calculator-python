@@ -21,7 +21,7 @@ A menu-driven command-line calculator that performs basic arithmetic operations 
 3. Choose an option (1-5) and enter the numbers when asked.
 
 ## Sample Output
-![Sample Output](output.png)
+![Sample Output](Screenshot%202026-12-07%20204703.png)
 
 ## What I Learned
 - Taking user input and converting it with `float()`
